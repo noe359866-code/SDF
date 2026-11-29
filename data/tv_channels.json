@@ -34,7 +34,7 @@
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1355754362.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1137382688.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -82,47 +82,6 @@
     }
   },
   {
-    "name": "TyC Sports",
-    "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-    "group": "Sports",
-    "tvg_id": "TyCSports.ar@SD",
-    "tvg_name": "TYC Sports",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
-    "language": "es",
-    "country": "AR",
-    "category": "sports",
-    "source": "IPTV-org, BDIX IPTV, Teleonline, BByte Jellyfin",
-    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
-    "stream_type": "hls",
-    "attributes": {
-      "tvg-id": "TyCSports.ar@SD",
-      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
-      "group-title": "Sports",
-      "tvg-name": "TYC Sports",
-      "tvg-chno": "700",
-      "channel-id": "custom.tycsports",
-      "tvg-country": "AR",
-      "tvg-language": "spa"
-    },
-    "headers": {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-      "Referer": "https://teleonline.org/canal/tyc-sports/"
-    },
-    "directives": [],
-    "stream_check": {
-      "status": "http_ok",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 6s por segmento, en vivo",
-      "playlist_kind": "master",
-      "media_url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/cb563e1e6574619098ce2164d4f562ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5bab6852db80148b6f4adafb8c2360625f5c98435ee3b24aa2fab2584c8e3ef7ac491ac62e58e68314c8c915bd8686469d168071f3129f9af68bdb15e038a059816f639f943a581facb33bfefc53bfce9f6d79af6529521b4694dbf99c601df68ac7c19a85a6916aed07c6c9048c6525b2039935f65854b06a6bd58a7da1a3fbfe4c5536aacd542357c81b4a4b994751895e81c7ddd86b7d8abc7312229e358a7a736ad9954373f54971c2c77589e94964170f654073628a23af51e800f304c7c2e6913e4301400c0b855ca595571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca37e090b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c829ca8d94ec8afac055545a523602d4b02ec4997903147f9e20f/135/1280x720_4077093/index.m3u8",
-      "resolution": "1280x720",
-      "segment_count": 3,
-      "is_live": true
-    }
-  },
-  {
     "name": "Goldmines Action",
     "url": "https://fta.ektv.in/live/584/master.m3u8",
     "group": "Movies",
@@ -154,7 +113,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://fta.ektv.in/live/584/master.m3u8",
-      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 5s por segmento, en vivo",
+      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 4s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://fta.ektv.in/live/584/584_0_aac.m3u8",
       "resolution": "720x576",
@@ -192,11 +151,11 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 9 segmentos, 6s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 10 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/1080p-vtt/index.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 9,
+      "segment_count": 10,
       "is_live": true
     }
   },
@@ -446,7 +405,7 @@
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
       "detail": "HLS master (720x404): Playlist HLS con 4 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb563e1e6574619098ce2164d4f5628cb872149c3356c94637fb0ac9209d022ccdf8b392be0fb02a439e01da731e6c570832ca1fde2d1c928c29a94c357d417587cab62fdc84415cb18c0d232dbb731e52fc6cabe11f7b1a5842876aff5f804a477edd0767423789fd3ae9271690c328a3451bf5dcfdfcedb06875a22302a7e406b38ebc0807813ff09b3e701ba4d5d5a079aa8542abf18a1fc11ddf29e334a53c4a1ae132b0e2f9499c33e72c084b681af3e52ecb9b05ee88d301b1fb00a2224a24b0afcede371349b346b407c76bff849a59a1a82884723eb801d76c8c39896aad069da324dc9e9ff90f750fe9e7536029aee0acc7de2d27af67f8b6e6cf3c2dd7a266183da967bb737361709c3ee24b7b73738ae4455c538fd0182eedc03be4cbb6/189/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb563e1e6574609098c83878d9f9628cb872149c3356c94637fb0ac9209d022ccdf8b392be0fb02a439e01da731e6e050c63ce108b7d1c928d78ac4c357d41758790e3728a84125cb0d806782bb17f1a56f86cabe11f7b1a5842876aff5f804a477edd0767423789fd3ae9271690c328a3451bf5dcfdfcedb06875a22302a7e406b38ebc0807813ff09b3e701ba4d5d5a079aa8542abf18a1fc11ddf29e334a53c4a1ae132b0e2f9499c33e72c084b681af3e52ecb9b05ee88d301b1fb00a2224a24b0afcede371349b346b407c76bff849a59a1a82884723eb801d76c8c39896aad069da324dc9e9ff90f750fe9e7536029aee0acc7de2d27af67f8b6e6cf3c2dd7a266183da967bb737d6d709c4596557b739d2ec422945b8646d78b8ee801b6eaab/165/720x404_1513283/index.m3u8",
       "resolution": "720x404",
       "segment_count": 4,
       "is_live": true
@@ -479,7 +438,7 @@
       "final_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fplaylist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 6 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w960948750_b1628000_slen.m3u8%3Fnimblesessionid%3D906437794",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w28430400_b1628000_slen.m3u8%3Fnimblesessionid%3D906809048",
       "resolution": "1280x720",
       "segment_count": 6,
       "is_live": true
@@ -558,7 +517,7 @@
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1349267535",
+      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1350384599",
       "resolution": "1280x720",
       "segment_count": 4,
       "is_live": true
@@ -674,7 +633,7 @@
     "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
     "group": "Entertainment",
     "tvg_id": "MTV.in@SD",
-    "tvg_name": "MTV (India) (396p)",
+    "tvg_name": "MTV India",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449",
     "language": "hi",
     "country": "IN",
@@ -687,7 +646,7 @@
       "tvg-logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449",
       "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
       "group-title": "Entertainment",
-      "tvg-name": "MTV (India) (396p)",
+      "tvg-name": "MTV India",
       "tvg-country": "IN",
       "tvg-language": "hin",
       "x-discovery-source-country": "IN"
@@ -744,6 +703,39 @@
       "media_url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_1080p.m3u8",
       "resolution": "1920x1080",
       "segment_count": 13,
+      "is_live": true
+    }
+  },
+  {
+    "name": "Food Network Latin America",
+    "url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2Findex.m3u8",
+    "group": "Cooking",
+    "tvg_id": "FoodNetworkLatinAmerica.us@Panregional",
+    "tvg_name": "",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+    "language": "la",
+    "country": "US",
+    "category": "cooking",
+    "source": "BByte Jellyfin, IPTV-org",
+    "source_url": "https://iptv.bbyte.app/jellyfin/live.m3u",
+    "stream_type": "hls",
+    "attributes": {
+      "tvg-id": "FoodNetworkLatinAmerica.us@Panregional",
+      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "group-title": "Cooking"
+    },
+    "headers": null,
+    "directives": [],
+    "stream_check": {
+      "status": "http_ok",
+      "http_status": 200,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2Findex.m3u8",
+      "detail": "HLS master: Playlist HLS con 4 segmentos, 3s por segmento, en vivo",
+      "playlist_kind": "master",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2F98542326.m3u8",
+      "resolution": "",
+      "segment_count": 4,
       "is_live": true
     }
   }
