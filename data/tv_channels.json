@@ -34,7 +34,7 @@
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1137382688.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1932914969.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -73,11 +73,47 @@
       "http_status": 200,
       "content_type": "application/x-mpegurl",
       "final_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 42 segmentos, 9s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 38 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/News18_Kannada_NW18_MOB-audio_98835_kan=98800-video=2293600.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 42,
+      "segment_count": 38,
+      "is_live": true
+    }
+  },
+  {
+    "name": "ESPN 3 Latin America",
+    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+    "group": "Sports",
+    "tvg_id": "ESPN3LatinAmerica.us@South",
+    "tvg_name": "",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+    "language": "la",
+    "country": "US",
+    "category": "sports",
+    "source": "IPTV-org",
+    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
+    "stream_type": "hls",
+    "attributes": {
+      "tvg-id": "ESPN3LatinAmerica.us@South",
+      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+      "group-title": "Sports"
+    },
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    "directives": [],
+    "stream_check": {
+      "status": "http_ok",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+      "detail": "HLS master (1920x1080): Playlist HLS con 49 segmentos, 4s por segmento, en vivo",
+      "playlist_kind": "master",
+      "media_url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3-video=3400000.m3u8",
+      "resolution": "1920x1080",
+      "segment_count": 49,
       "is_live": true
     }
   },
@@ -113,7 +149,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://fta.ektv.in/live/584/master.m3u8",
-      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 4s por segmento, en vivo",
+      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 5s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://fta.ektv.in/live/584/584_0_aac.m3u8",
       "resolution": "720x576",
@@ -151,11 +187,11 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 10 segmentos, 6s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 9 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/1080p-vtt/index.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 10,
+      "segment_count": 9,
       "is_live": true
     }
   },
@@ -271,7 +307,7 @@
       "http_status": 200,
       "content_type": "application/x-mpegurl",
       "final_url": "https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8",
-      "detail": "Playlist HLS con 10 segmentos, 6s por segmento, en vivo",
+      "detail": "Playlist HLS con 10 segmentos, 5s por segmento, en vivo",
       "playlist_kind": "media",
       "media_url": "",
       "resolution": "",
@@ -405,7 +441,7 @@
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
       "detail": "HLS master (720x404): Playlist HLS con 4 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb563e1e6574609098c83878d9f9628cb872149c3356c94637fb0ac9209d022ccdf8b392be0fb02a439e01da731e6e050c63ce108b7d1c928d78ac4c357d41758790e3728a84125cb0d806782bb17f1a56f86cabe11f7b1a5842876aff5f804a477edd0767423789fd3ae9271690c328a3451bf5dcfdfcedb06875a22302a7e406b38ebc0807813ff09b3e701ba4d5d5a079aa8542abf18a1fc11ddf29e334a53c4a1ae132b0e2f9499c33e72c084b681af3e52ecb9b05ee88d301b1fb00a2224a24b0afcede371349b346b407c76bff849a59a1a82884723eb801d76c8c39896aad069da324dc9e9ff90f750fe9e7536029aee0acc7de2d27af67f8b6e6cf3c2dd7a266183da967bb737d6d709c4596557b739d2ec422945b8646d78b8ee801b6eaab/165/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb573e1e6573658884cb3667cef54982f76516f74a54b2281cf205c92b944344f0f4b581bc18ab371e801ec0651879595b619811d97c03da8b29ae50297d16229b85e028db910f08e3dd0b7b2cb02b4800fc08777114690ab168b195e747d74c3651853c605f2688b949ce320381d549a95713b9d3ac41a4a9976db56023bae21afbef9000109a35f2e03669adecca73b060f3b34df8d88d05c907d928e337a5722246e132b0e0e0499131eb260e512c7498ca1ef9ac0fe48dce3e6bd619a0216fbcc7a3164e741fa63e8d8afae07256565f5351ea6ff1413abe12914c857fa46ebd369eee5cab97f9b53e721d82896f576a83eda184f5303ff043e3b6fbdc706896e45b29099d1fb8584b32f3ac9b4364a2ca46659be37c3886f1ab95c6658d194ce392c8cc10/107/720x404_1513283/index.m3u8",
       "resolution": "720x404",
       "segment_count": 4,
       "is_live": true
@@ -438,7 +474,7 @@
       "final_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fplaylist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 6 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w28430400_b1628000_slen.m3u8%3Fnimblesessionid%3D906809048",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w1159408362_b1628000_slen.m3u8%3Fnimblesessionid%3D907048834",
       "resolution": "1280x720",
       "segment_count": 6,
       "is_live": true
@@ -517,7 +553,7 @@
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1350384599",
+      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1351015218",
       "resolution": "1280x720",
       "segment_count": 4,
       "is_live": true
@@ -703,39 +739,6 @@
       "media_url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_1080p.m3u8",
       "resolution": "1920x1080",
       "segment_count": 13,
-      "is_live": true
-    }
-  },
-  {
-    "name": "Food Network Latin America",
-    "url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2Findex.m3u8",
-    "group": "Cooking",
-    "tvg_id": "FoodNetworkLatinAmerica.us@Panregional",
-    "tvg_name": "",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-    "language": "la",
-    "country": "US",
-    "category": "cooking",
-    "source": "BByte Jellyfin, IPTV-org",
-    "source_url": "https://iptv.bbyte.app/jellyfin/live.m3u",
-    "stream_type": "hls",
-    "attributes": {
-      "tvg-id": "FoodNetworkLatinAmerica.us@Panregional",
-      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-      "group-title": "Cooking"
-    },
-    "headers": null,
-    "directives": [],
-    "stream_check": {
-      "status": "http_ok",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2Findex.m3u8",
-      "detail": "HLS master: Playlist HLS con 4 segmentos, 3s por segmento, en vivo",
-      "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=http%3A%2F%2F168.196.127.137%3A6001%2Fplay%2Fa09v%2F98542326.m3u8",
-      "resolution": "",
-      "segment_count": 4,
       "is_live": true
     }
   }
