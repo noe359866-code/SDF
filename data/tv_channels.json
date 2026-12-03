@@ -17,7 +17,7 @@
       "tvg-logo": "https://i.imgur.com/hVNIwgE.png",
       "group-title": "General",
       "tvg-name": "Love Nature",
-      "tvg-chno": "517",
+      "tvg-chno": "881",
       "channel-id": "LoveNature.us",
       "tvg-country": "US",
       "tvg-language": "eng"
@@ -34,7 +34,7 @@
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1939640839.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1003283780.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -73,11 +73,11 @@
       "http_status": 200,
       "content_type": "application/x-mpegurl",
       "final_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 42 segmentos, 9s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 39 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/News18_Kannada_NW18_MOB-audio_98835_kan=98800-video=2293600.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 42,
+      "segment_count": 39,
       "is_live": true
     }
   },
@@ -100,7 +100,7 @@
       "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
       "group-title": "Movies",
       "tvg-name": "AXN Movies",
-      "tvg-chno": "956",
+      "tvg-chno": "666",
       "channel-id": "AXNMovies.pt",
       "tvg-country": "PT",
       "tvg-language": "por"
@@ -114,7 +114,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "http://50.7.120.34:8080/AXN_BLACK/tracks-v1a1/mono.m3u8",
       "resolution": "1280x720",
@@ -125,7 +125,7 @@
   {
     "name": "Comedy Central",
     "url": "https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8",
-    "group": "Backup",
+    "group": "International",
     "tvg_id": "ComedyCentral.us",
     "tvg_name": "Comedy Central",
     "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-central.png",
@@ -139,11 +139,11 @@
       "tvg-id": "ComedyCentral.us",
       "tvg-name": "Comedy Central",
       "tvg-logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-central.png",
+      "tvg-chno": "688",
       "channel-id": "ComedyCentral.us",
       "tvg-country": "US",
       "tvg-language": "eng",
-      "group-title": "Backup",
-      "tvg-chno": "984"
+      "group-title": "International"
     },
     "headers": null,
     "directives": [],
@@ -218,7 +218,7 @@
       "channel-id": "EpicMusic.in@SD",
       "tvg-country": "IN",
       "tvg-language": "hin",
-      "tvg-chno": "182"
+      "tvg-chno": "191"
     },
     "headers": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
@@ -229,7 +229,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://fta.ektv.in/live/469/master.m3u8",
-      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 6s por segmento, en vivo",
+      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 5s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://fta.ektv.in/live/469/469_0_aac.m3u8",
       "resolution": "720x576",
@@ -255,7 +255,7 @@
       "tvg-logo": "https://i.imgur.com/Taqj4yi.png",
       "group-title": "Lifestyle",
       "tvg-name": "FashionBox",
-      "tvg-chno": "425",
+      "tvg-chno": "699",
       "channel-id": "FashionBox.nl@SD",
       "tvg-country": "NL",
       "tvg-language": "eng"
@@ -402,11 +402,11 @@
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
-      "detail": "HLS master (720x404): Playlist HLS con 4 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
+      "detail": "HLS master (720x404): Playlist HLS con 5 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb54391c6573638f84cb3766cef044a6f92a01f5212db05372d90cc62b9f4a0598c9b987af1abc2c03dd00df7f0e7f455463ce1ade2e0595c32ffd5330611675cc99af738a9b4714b1895b7b2ee02c4f57f60f14b2996218a1819ba3185fcf1b3020aa645b583b99b80dbd151694c45fc85d01b19fa31019e08e92ad77609bff1ce7a7f12c188d2ef8e24d62aa17eb725170ebec6fe3d59d0ec01dd364d32c2a7724b9f122e5efbb54ce1eed3900562537feea1ccb9b0de688c8215114165912fe82c64161da6e45267c037d69acf11f25687684e7048c6525b2039900a035847daf1b9da324dc9e9ff90f750fe9e7536029aee0acc7de2d27af67f8b6e6cf3c2dd7a266183da967ba7579d8f16032cb3ca5cfeb8ba4c685b7204648e0635978fd9e/72/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb543e1e6573638b84cb3f6ecef344a6f92a01f5212db05372d90cc62b9f4a0598c9b987af1abc2c03dd00df7f0e7f450e66c310d67f55c0c32ffe5030611675cc99af73d89a1b14b18d077c7ee6281750fe0841b275690ab168b195e747d74c3651853c605f2688b949ce320381d549a95713b9d3ac41a4a9976db56023bae21afbef9000109a35f2e036788f1f47f1ba9afef5cf2e2b204b4e31f65f39774e075bcfbbe098b9e03efc15eb370817017590837894c667f4b0e65a1dba3c1c705376eea29df04b30cb625b48eafec8ab6aed5c9fc771f3004ddb0afa1bd1d0ebfa75ac1f879f60af8041e0f2a19bd166fe3e804bfc/45/720x404_1513283/index.m3u8",
       "resolution": "720x404",
-      "segment_count": 4,
+      "segment_count": 5,
       "is_live": true
     }
   },
@@ -437,34 +437,34 @@
       "final_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fplaylist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 6 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w1332234802_b1628000_slen.m3u8%3Fnimblesessionid%3D908735919",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w436715074_b1628000_slen.m3u8%3Fnimblesessionid%3D909673379",
       "resolution": "1280x720",
       "segment_count": 6,
       "is_live": true
     }
   },
   {
-    "name": "BBC World",
-    "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
-    "group": "International",
-    "tvg_id": "custom.bbcworld",
-    "tvg_name": "BBC World",
-    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-world-news.png",
+    "name": "Alone",
+    "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "group": "Documentaries",
+    "tvg_id": "Alone.us",
+    "tvg_name": "Alone",
+    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alone.png",
     "language": "en",
-    "country": "GB",
+    "country": "US",
     "category": "other",
     "source": "BDIX IPTV",
     "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
     "stream_type": "hls",
     "attributes": {
-      "tvg-id": "custom.bbcworld",
-      "tvg-name": "BBC World",
-      "tvg-logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-world-news.png",
-      "tvg-chno": "413",
-      "channel-id": "custom.bbcworld",
-      "tvg-country": "GB",
+      "tvg-id": "Alone.us",
+      "tvg-name": "Alone",
+      "tvg-logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alone.png",
+      "tvg-chno": "853",
+      "channel-id": "Alone.us",
+      "tvg-country": "US",
       "tvg-language": "eng",
-      "group-title": "International"
+      "group-title": "Documentaries"
     },
     "headers": null,
     "directives": [],
@@ -472,12 +472,12 @@
       "status": "http_ok",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
-      "detail": "HLS master (768x432): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
+      "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "detail": "HLS master (1280x720): Playlist HLS con 10 segmentos, 8s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://tvsen1.aynaott.com/shn6jGTk/tracks-v1a1/mono.ts.m3u8",
-      "resolution": "768x432",
-      "segment_count": 4,
+      "media_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261013T134051.m3u8",
+      "resolution": "1280x720",
+      "segment_count": 10,
       "is_live": true
     }
   },
@@ -502,7 +502,7 @@
       "channel-id": "AnandaTV.bd",
       "tvg-country": "BD",
       "tvg-language": "ben",
-      "tvg-chno": "1"
+      "tvg-chno": "2"
     },
     "headers": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -514,9 +514,9 @@
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1355647775",
+      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1358144282",
       "resolution": "1280x720",
       "segment_count": 4,
       "is_live": true
@@ -541,7 +541,7 @@
       "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
       "group-title": "News",
       "tvg-name": "M1",
-      "tvg-chno": "1035",
+      "tvg-chno": "731",
       "channel-id": "M1.ua@SD",
       "tvg-country": "UA",
       "tvg-language": "ukr"
@@ -584,8 +584,7 @@
       "tvg-name": "Goldmines Action",
       "channel-id": "GoldminesAction.in",
       "tvg-country": "IN",
-      "tvg-language": "hin",
-      "tvg-chno": "124"
+      "tvg-language": "hin"
     },
     "headers": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
@@ -622,7 +621,7 @@
       "tvg-logo": "https://i.imgur.com/wvQYWsj.png",
       "group-title": "Series",
       "tvg-name": "Inside Crime",
-      "tvg-chno": "512",
+      "tvg-chno": "876",
       "channel-id": "InsideCrime.us",
       "tvg-country": "US",
       "tvg-language": "eng"
@@ -697,7 +696,7 @@
       "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
       "group-title": "Entertainment",
       "tvg-name": "MTV India",
-      "tvg-chno": "919",
+      "tvg-chno": "342",
       "channel-id": "MTV.in@SD",
       "tvg-country": "IN",
       "tvg-language": "hin",
@@ -738,7 +737,7 @@
       "tvg-logo": "https://i.imgur.com/s4eGYEP.jpg",
       "group-title": "Lifestyle",
       "tvg-name": "Global Fashion Channel",
-      "tvg-chno": "430",
+      "tvg-chno": "712",
       "channel-id": "GlobalFashionChannel.us@SD",
       "tvg-country": "US",
       "tvg-language": "eng"
