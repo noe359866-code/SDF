@@ -34,7 +34,7 @@
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w7644952.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w695244836.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -114,7 +114,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "http://50.7.120.34:8080/AXN_BLACK/tracks-v1a1/mono.m3u8",
       "resolution": "1280x720",
@@ -383,6 +383,42 @@
     }
   },
   {
+    "name": "CNBC Indonesia",
+    "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+    "group": "Business",
+    "tvg_id": "CNBCIndonesia.id@SD",
+    "tvg_name": "",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
+    "language": "unknown",
+    "country": "ID",
+    "category": "business",
+    "source": "IPTV-org",
+    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
+    "stream_type": "hls",
+    "attributes": {
+      "tvg-id": "CNBCIndonesia.id@SD",
+      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
+      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "group-title": "Business"
+    },
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+    },
+    "directives": [],
+    "stream_check": {
+      "status": "http_ok",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+      "detail": "Playlist HLS con 9 segmentos, 10s por segmento, en vivo",
+      "playlist_kind": "media",
+      "media_url": "",
+      "resolution": "",
+      "segment_count": 9,
+      "is_live": true
+    }
+  },
+  {
     "name": "Fox Weather KTVU",
     "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
     "group": "Weather",
@@ -407,11 +443,11 @@
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
-      "detail": "HLS master (720x404): Playlist HLS con 4 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
+      "detail": "HLS master (720x404): Playlist HLS con 5 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb54391c6573628884cb3d60cef340a2f92a01f5212db05372d90cc62b9f4a0598c9b987af1abc2c03dd00df7f0e7f450936cb1ddc7a54cfc32cfa5265611675cc99af738acb1a14b3890c2823ba724b56f80c16b2996218a1819ba3185fcf1b3020aa645b583b99b80dbd151694c45fc85d01b19fa31019e08e92ad77609bff1ce7a7f12c188d2ef8e24d62b417b1771a70ebee68eec3c426c11ad823b206a2aa265a4b22a0b4e8128363cb3b1e59681af3e52cc39a0de188d301b1fb00bf539ea9970eb7de37dde2e2ac0dffc86bffa29a59a1a82884723eb801d76c8c39896aad069da324dc9e9ff90f750fe9e7536029aee0acc7de2d27af67f8b6e6cf3c2dd7a266183da967ba7b72d8f14d28e33da5df6dc110cc03e5b5b8945a547fcbb55c/99/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb513f007f707b8f9fcd2162d4d36cc3af707fe5312da76d3ef40ac229dc6a11c1fea090a914ad775d811bcc755b6d055c6ecd1ada615795d87cb550352a166993cae07fc49c430cb08d592d2bb32f1b599c5e2ff81d82d9448b606ab00ef714301de11d6b5272bea908e92311e7a830b90158ab3009ac0b576721c01f19bdb02ffeaaa30416894691ab2c4a83179dd0a3915c7fe8ab50a62bb78be5a564bfd9fa0091ec61dfd3d33afa06ad170151217c9e8f43d1a32185febc240daa3c0b4e1f5be8a69fb36b249255425fecf0d9f034b147bce95fe16a54ea58ceafe5927c93136f4dc8d7469ed98ec054a4f607c09d0c5a/186/720x404_1513283/index.m3u8",
       "resolution": "720x404",
-      "segment_count": 4,
+      "segment_count": 5,
       "is_live": true
     }
   },
@@ -442,7 +478,7 @@
       "final_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fplaylist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 6 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w1500912625_b1628000_slen.m3u8%3Fnimblesessionid%3D923357299",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w253834152_b1628000_slen.m3u8%3Fnimblesessionid%3D923579063",
       "resolution": "1280x720",
       "segment_count": 6,
       "is_live": true
@@ -487,42 +523,43 @@
     }
   },
   {
-    "name": "Ananda TV",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
+    "name": "Asianet Middle East",
+    "url": "https://fta.ektv.in/live/697/master.m3u8",
     "group": "Entertainment",
-    "tvg_id": "AnandaTV.bd@SD",
-    "tvg_name": "Ananda TV",
-    "logo": "https://i.imgur.com/jkbo7Qe.png",
-    "language": "bn",
-    "country": "BD",
+    "tvg_id": "AsianetMiddleEast.in@SD",
+    "tvg_name": "Asianet Middle East",
+    "logo": "https://i.imgur.com/du9iZ0s.png",
+    "language": "ml",
+    "country": "IN",
     "category": "general",
-    "source": "IPTV-org, IPTV Web, BDIX IPTV",
+    "source": "IPTV-org, BDIX IPTV",
     "source_url": "https://iptv-org.github.io/iptv/index.m3u",
     "stream_type": "hls",
     "attributes": {
-      "tvg-id": "AnandaTV.bd@SD",
-      "tvg-logo": "https://i.imgur.com/jkbo7Qe.png",
+      "tvg-id": "AsianetMiddleEast.in@SD",
+      "tvg-logo": "https://i.imgur.com/du9iZ0s.png",
+      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
       "group-title": "Entertainment",
-      "tvg-name": "Ananda TV",
-      "channel-id": "AnandaTV.bd",
-      "tvg-country": "BD",
-      "tvg-language": "ben"
+      "tvg-name": "Asianet Middle East",
+      "channel-id": "AsianetMiddleEast.in@SD",
+      "tvg-country": "IN",
+      "tvg-language": "mal",
+      "x-discovery-source-country": "IN"
     },
     "headers": {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-      "Referer": "https://iptv-web.app/BD/AnandaTV.bd/"
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
     },
     "directives": [],
     "stream_check": {
       "status": "http_ok",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 7s por segmento, en vivo",
+      "final_url": "https://fta.ektv.in/live/697/master.m3u8",
+      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 5s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1393321229",
-      "resolution": "1280x720",
-      "segment_count": 4,
+      "media_url": "https://fta.ektv.in/live/697/697_0_aac.m3u8",
+      "resolution": "720x576",
+      "segment_count": 5,
       "is_live": true
     }
   },
@@ -599,7 +636,7 @@
       "status": "http_ok",
       "http_status": 206,
       "content_type": "application/x-mpegurl",
-      "final_url": "http://45.185.15.154:9080/cloud/stream/7f5db27879554d3f81f075fcb0bf529e/64/index.m3u8",
+      "final_url": "http://45.185.15.154:9080/cloud/stream/6324f86e34874d07a54c17fe227a7262/64/index.m3u8",
       "detail": "Playlist HLS con 5 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "media",
       "media_url": "",
@@ -638,11 +675,11 @@
       "http_status": 206,
       "content_type": "application/x-mpegurl",
       "final_url": "https://d31z96rdrmwfsp.cloudfront.net/master.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 12 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 10 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://d31z96rdrmwfsp.cloudfront.net/5.m3u8",
       "resolution": "1280x720",
-      "segment_count": 12,
+      "segment_count": 10,
       "is_live": true
     }
   },
@@ -721,44 +758,6 @@
       "media_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8",
       "resolution": "704x396",
       "segment_count": 8,
-      "is_live": true
-    }
-  },
-  {
-    "name": "Global Fashion Channel",
-    "url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8",
-    "group": "Lifestyle",
-    "tvg_id": "GlobalFashionChannel.us@SD",
-    "tvg_name": "Global Fashion Channel",
-    "logo": "https://i.imgur.com/s4eGYEP.jpg",
-    "language": "en",
-    "country": "US",
-    "category": "culture",
-    "source": "IPTV-org, BDIX IPTV, BByte Jellyfin",
-    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
-    "stream_type": "hls",
-    "attributes": {
-      "tvg-id": "GlobalFashionChannel.us@SD",
-      "tvg-logo": "https://i.imgur.com/s4eGYEP.jpg",
-      "group-title": "Lifestyle",
-      "tvg-name": "Global Fashion Channel",
-      "tvg-chno": "667",
-      "channel-id": "GlobalFashionChannel.us@SD",
-      "tvg-country": "US",
-      "tvg-language": "eng"
-    },
-    "headers": null,
-    "directives": [],
-    "stream_check": {
-      "status": "http_ok",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 13 segmentos, 7s por segmento, en vivo",
-      "playlist_kind": "master",
-      "media_url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_1080p.m3u8",
-      "resolution": "1920x1080",
-      "segment_count": 13,
       "is_live": true
     }
   }
