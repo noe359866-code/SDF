@@ -34,7 +34,7 @@
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w2065942579.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1754211766.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -73,11 +73,11 @@
       "http_status": 200,
       "content_type": "application/x-mpegurl",
       "final_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 38 segmentos, 9s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 42 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/News18_Kannada_NW18_MOB-audio_98835_kan=98800-video=2293600.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 38,
+      "segment_count": 42,
       "is_live": true
     }
   },
@@ -152,11 +152,11 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 9 segmentos, 6s por segmento, en vivo",
+      "detail": "HLS master (1920x1080): Playlist HLS con 10 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://aenetworks-insidecrime-rakuten.amagi.tv/1080p-vtt/index.m3u8",
       "resolution": "1920x1080",
-      "segment_count": 9,
+      "segment_count": 10,
       "is_live": true
     }
   },
@@ -442,7 +442,7 @@
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
       "detail": "HLS master (720x404): Playlist HLS con 5 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb543d19796c64869ed43e60d6ef49a9f92a01f5212db05372d90cc62b9f4a0598c9b987af1abc2c03dd00df7f0e7f450f60994fd97e0796c32cfa5833611675cc99af72d1cd4014e6890d2a2ce57e1900fc0946b2446901b12fefd0e44dd4036735da4b0870208cb30af85473ffb27fee5fb55f60ef4b0f081f1dc01d08cf904493fdf2659def4d3f374e077c723d97ababc49d742305e62b847ff333b34bddc7efeb8252dbc5fb71937bd1102f15164bd4a37192c753b3d6d74c21886329450a5af4ecc2b01a4ee63d23569bae9aef859eed15709ce7e2f43338641cdc047265057ee9d0a9d7/110/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb5138007976679098cd216ed5d36cc3af707fe5312da76d3ef40ac229dc6a11c1fea090a914ad775d811bcc755f3e545e66c81e886157958a2fb550352a1669cbcebb78c490145bb5d80c2a2fe7291f049c5e2ff81d82d9448b606ab00ef714301de11d6b5272bea908e92311e7a830b90158ab3009ac0b576721c01f19bdb02ffeaaa30416894691ab2c4a83179dd0a3915c7fe8ab50a62bb78be5a564bfd9fa0091ec61dfd3d33afa06ad170151217c9e8f43d1a32185febc240daa3c0b4e1f5be8a69fb36b249255425fecf0d9f034b147bce95fe16a54ea50c9afe5c54090136fd0a082186925029fec77c1a204f55151/101/720x404_1513283/index.m3u8",
       "resolution": "720x404",
       "segment_count": 5,
       "is_live": true
@@ -475,7 +475,7 @@
       "final_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fplaylist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 6 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w317096704_b1628000_slen.m3u8%3Fnimblesessionid%3D923808235",
+      "media_url": "https://iptv.bbyte.app/proxy/stream?url=https%3A%2F%2F3abn.bozztv.com%2F3abn2%2F3abn_live%2Fsmil%3A3abn_live.smil%2Fchunklist_w882629939_b1628000_slen.m3u8%3Fnimblesessionid%3D924154200",
       "resolution": "1280x720",
       "segment_count": 6,
       "is_live": true
@@ -511,11 +511,11 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 10 segmentos, 8s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 11 segmentos, 8s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261207T144918.m3u8",
       "resolution": "1280x720",
-      "segment_count": 10,
+      "segment_count": 11,
       "is_live": true
     }
   },
@@ -551,9 +551,9 @@
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1394263727",
+      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1395052701",
       "resolution": "1280x720",
       "segment_count": 4,
       "is_live": true
@@ -632,7 +632,7 @@
       "status": "http_ok",
       "http_status": 206,
       "content_type": "application/x-mpegurl",
-      "final_url": "http://45.185.15.154:9080/cloud/stream/3bd033503fd8485ba74657fc1051325f/64/index.m3u8",
+      "final_url": "http://45.185.15.154:9080/cloud/stream/ca6305eb9fcc475b98da9e6364e0ea0a/64/index.m3u8",
       "detail": "Playlist HLS con 5 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "media",
       "media_url": "",
@@ -651,7 +651,7 @@
     "language": "en",
     "country": "US",
     "category": "series",
-    "source": "IPTV-org, BDIX IPTV",
+    "source": "IPTV-org, BDIX IPTV, Plex",
     "source_url": "https://iptv-org.github.io/iptv/index.m3u",
     "stream_type": "hls",
     "attributes": {
@@ -671,11 +671,11 @@
       "http_status": 206,
       "content_type": "application/x-mpegurl",
       "final_url": "https://d31z96rdrmwfsp.cloudfront.net/master.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 12 segmentos, 7s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 11 segmentos, 7s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://d31z96rdrmwfsp.cloudfront.net/5.m3u8",
       "resolution": "1280x720",
-      "segment_count": 12,
+      "segment_count": 11,
       "is_live": true
     }
   },
