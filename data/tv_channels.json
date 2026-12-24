@@ -31,9 +31,9 @@
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-      "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 18s por segmento, en vivo",
+      "detail": "HLS master (1280x720): Playlist HLS con 3 segmentos, 19s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w1177091510.m3u8",
+      "media_url": "https://cdn1.logichost.in/ajmantv/live/chunklist_w405072438.m3u8",
       "resolution": "1280x720",
       "segment_count": 3,
       "is_live": true
@@ -231,7 +231,7 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://fta.ektv.in/live/469/master.m3u8",
-      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 5s por segmento, en vivo",
+      "detail": "HLS master (720x576): Playlist HLS con 5 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
       "media_url": "https://fta.ektv.in/live/469/469_0_aac.m3u8",
       "resolution": "720x576",
@@ -344,42 +344,6 @@
     }
   },
   {
-    "name": "CNBC Indonesia",
-    "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
-    "group": "Business",
-    "tvg_id": "CNBCIndonesia.id@SD",
-    "tvg_name": "",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
-    "language": "unknown",
-    "country": "ID",
-    "category": "business",
-    "source": "IPTV-org",
-    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
-    "stream_type": "hls",
-    "attributes": {
-      "tvg-id": "CNBCIndonesia.id@SD",
-      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
-      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-      "group-title": "Business"
-    },
-    "headers": {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-    },
-    "directives": [],
-    "stream_check": {
-      "status": "http_ok",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
-      "detail": "Playlist HLS con 9 segmentos, 10s por segmento, en vivo",
-      "playlist_kind": "media",
-      "media_url": "",
-      "resolution": "",
-      "segment_count": 9,
-      "is_live": true
-    }
-  },
-  {
     "name": "Fox Weather KTVU",
     "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
     "group": "Weather",
@@ -406,7 +370,7 @@
       "final_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
       "detail": "HLS master (720x404): Playlist HLS con 5 segmentos, 7s por segmento, en vivo; variantes descartadas: 1",
       "playlist_kind": "master",
-      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb563f007f737b8c9bca2167d1f9628cb872149c3356c94637fb0ac9209d022ccdf8b392be0fb02a439e01da731e3e005c65cb4c8b751c91887afe4c357d417587cae47e8884135ce18c0e782fe2721600af6c45ea0d6bf372747872e708863b6826e6007a5336cd8e1dfc320786a222b14d57fa8d40b5f44f7062e1021fa1f84ed2a2b41f1c8b3d8b81067897397d3fb5631a41b74f900429ee6a4e15228136d6987bc92ff3dbc421f004e37b2a502b7e988776a98b37cae9be4f74a84765651654e8ad96f203199e53515dfbebc4ad2aae5d9afb45fb003dd956c0afe5de35bb136f99af379debb3c89392d954c3c22db78e/68/720x404_1513283/index.m3u8",
+      "media_url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/cb563500797161909bc23678d2f7628cb872149c3356c94637fb0ac9209d022ccdf8b392be0fb02a439e01da731e6a560933cc19882f1c91887ffb4c357d417587cab62ddc84465cb5de5e2829b37c1a59fc6c45ea0d6bf372747872e708863b6826e6007a5336cd8e1dfc320786a222b14d57fa8d40b5f44f7062e1021fa1f84ed2a2b41f1c8b3d8b81067897397d3fb5631a41b74f900429ee6a4e15228136d6987bc92ff3dbc421f004e37b2a502b7e988776a98b37cae9be4f74a84765651654e8ad96f203199e53515dfbebc4ad2aae5d9afb45fb003dd851c81b645159eb78b0c1d5d79dd82087ea07b3390a2c39a64053/104/720x404_1513283/index.m3u8",
       "resolution": "720x404",
       "segment_count": 5,
       "is_live": true
@@ -486,7 +450,7 @@
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
       "detail": "HLS master (1280x720): Playlist HLS con 4 segmentos, 6s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1403743780",
+      "media_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/chunks.m3u8?nimblesessionid=1404485591",
       "resolution": "1280x720",
       "segment_count": 4,
       "is_live": true
@@ -565,7 +529,7 @@
       "status": "http_ok",
       "http_status": 206,
       "content_type": "application/x-mpegurl",
-      "final_url": "http://45.185.15.154:9080/cloud/stream/a056dbe4f29a4598ad7dbbd9b34ab193/64/index.m3u8",
+      "final_url": "http://45.185.15.154:9080/cloud/stream/ca072e0b3da74e41ac4620faeaee814a/64/index.m3u8",
       "detail": "Playlist HLS con 5 segmentos, 9s por segmento, en vivo",
       "playlist_kind": "media",
       "media_url": "",
@@ -696,38 +660,43 @@
     }
   },
   {
-    "name": "Food Network Italia",
-    "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
-    "group": "CXTv",
-    "tvg_id": "FoodNetwork.it@SD",
-    "tvg_name": "",
-    "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/72056b5db832790b248d6544b6cbd902.webp",
+    "name": "Foodxp",
+    "url": "https://techtraveleat.in/stream.m3u8?id=foodxp",
+    "group": "Cooking",
+    "tvg_id": "Foodxp.uk@SD",
+    "tvg_name": "Foodxp",
+    "logo": "https://i.imgur.com/zOWog5j.png",
     "language": "unknown",
-    "country": "IT",
+    "country": "GB",
     "category": "cooking",
-    "source": "CXTv, IPTV-org",
-    "source_url": "https://www.cxtvenvivo.com/tv-en-vivo/food-network-italia",
+    "source": "IPTV-org, Samsung TV Plus",
+    "source_url": "https://iptv-org.github.io/iptv/index.m3u",
     "stream_type": "hls",
     "attributes": {
-      "tvg-id": "FoodNetwork.it@SD",
-      "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-      "group-title": "Cooking"
+      "tvg-id": "Foodxp.uk@SD",
+      "tvg-logo": "https://i.imgur.com/zOWog5j.png",
+      "http-referrer": "https://bhoomtv.org/",
+      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36",
+      "group-title": "Cooking",
+      "channel-id": "IN3000003QJ-in",
+      "tvg-chno": "2106",
+      "tvg-name": "Foodxp"
     },
     "headers": {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-      "Referer": "https://www.cxtvenvivo.com/tv-en-vivo/food-network-italia"
+      "Referer": "https://bhoomtv.org/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36"
     },
     "directives": [],
     "stream_check": {
       "status": "http_ok",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
-      "detail": "HLS master (1920x1080): Playlist HLS con 6 segmentos, 12s por segmento, en vivo",
+      "final_url": "https://techtraveleat.in/stream.m3u8?id=foodxp",
+      "detail": "HLS master (1920x1080): Playlist HLS con 3 segmentos, 2s por segmento, en vivo",
       "playlist_kind": "master",
-      "media_url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index__1.m3u8",
+      "media_url": "https://techtraveleat.in/stream.php?proxy=on&url=aHR0cHM6Ly9hbWcwMDQxNi1hbWcwMDQxNmMxMC1zYW1zdW5nLWluLTQ4ODMucGxheW91dHMubm93LmFtYWdpLnR2L3RzLWFwLXMxLW4xL3BsYXlsaXN0L2FtZzAwNDE2LXRyYXZlbHhwLWZvb2R4cC1zYW1zdW5naW4veTFNNEYyVnhZNUNhMUQ5RWo0d2Y2b0phUHRCSU5jbzFmN0l6eml1VlFCN0dySS1uX1VydmRseVVEN2s0Vkd0VlZuZURIOXBsRWJhZU92UUVVeWxGRDhQY3JYN2FuZ3dLdE1nWFVWTFhCMkpON2xKTWkzQkRWZHpxRVFmTWZaWnhGeHpsRENFSFk5anpXYk4yVE1XUWFkb3BlTW4wd21RNmVrUmNtVTlKNHFsWXBmLTFWRURGT3ZlMFQxV1VMaFBtbnhQSTFrLW0wZFpTelJlSEl2RkZsSlR3NlpncXZiNVg3TlI5Z0IwbkdrZFVsNFJ3a3JzeTNMaTdXa2xYOWJVa1pESEhzSnJfTkU3dTlLS29tNDJna1dUcEdvNmtNSXhpTnJKQzdTZEd4cWNaeUNTUG15V05yTFBlVUVBcXJOQkpZRzNJajhiZXFtVmg3RGFwNElHM0FrVEFJcnh1S1pwTm9jWHNEenF2N3lha2lYbTNwU3FFLTBJU05NdVFVWnFuZi1LRnY2QkZoaXpHeV9YWGFBd2VJMHcxajFPbWxYcklhZk5NNko5RGJ3d1dCSnFUVzVMU2doNG9OQnZQd0hfRUF4ZTg3STZCOUFjdmhUVklEYVl6anh0TlItUUFRVkNwYmZXVE4ybkpBUS1HUGpLeUdCYUlVUE8xS2JyMmlyQklhX3VPaVJLX1hPNnpDOERfVGZ3LWF4ZFI1WUJaTlM5N2RON3FhUm9qT1pJVmxyVGsxVGRZVUtLbnQ3MnFOUjhJTmhCZUNmR1N4SGlKZ2Mwc1hWdUJaQzl1Y0I4QWhVYXhUZG9UUWhRaDJSU3dfVmdoWldmM3JUUWVXVUFvMVpfZnhrcUpNUGxJT2Z1WUNXSS8xMTUvMTkyMHgxMDgwXzQ1MDAwMDAvaW5kZXgubTN1OA==",
       "resolution": "1920x1080",
-      "segment_count": 6,
+      "segment_count": 3,
       "is_live": true
     }
   },
@@ -761,13 +730,53 @@
       "status": "http_ok",
       "http_status": 200,
       "content_type": "video/mp2t",
-      "final_url": "http://1204786.3285434280.aftermarketbulk.com/live/YqXTywueEV/damp2purchase/20622.ts?token=ShJcU0BbQQNHCwQBUwIAXV9UAwlTBAcDVQADAANQUAMAUg0HAgFTXwQbGBpEF0dcWF1vWQIXXlMBVFAFSUZGQVRCa1tXEVkbVAsEDABbAxsVEkRZC1BGWwBVWw9VUQQKBgcYEENaBxtfGwUMB1QDDgwSHBIDTRAEQwwDWzoAVkRYU1EQCV0WVQkVFldZPFFcVFFeVEQPRlETTkBeFhQRCBNxWVNJXA0XBlZZGhtBV1BNQlFEAxdeQwNWVA9HSBFRXkVaRkFKQQNHbGcaG0FQQU1VXkMPWgpDC0AWREdIEVtCb0ZXQEcRXARUUUoVWRcJGxwSXQdNOwJeDAxSBhBaXV9DFggRAkEVR1RbVl4XWktmQFlURA9GUAFRWg9TXREeE0VBW1cRWRtUXQYLVFRUWAEEUwQAA1AHAFFWU1AFUQYFCAAGV1ZQWEdE",
+      "final_url": "http://1204786.3285434280.growthtry.com/live/YqXTywueEV/damp2purchase/20622.ts?token=ShJcU0BbQQNHDgwPVAUHCgsEVVFXBQIEVVsHDgYGAwUFBlIKCwtaCgQbGBpEF0dcWF1vWQIXXlMBVFAFSUZGQVRCa1tXEVkbVAsEDABbAxsVEkRZC1BGWwBVWw9VXQMKAAEYEENaBxtfGwcLAFIGDw0SHBIDTRAEQwwDWzoAVkRYU1EQCV0WVQkVFldZPFFcVFFeVEQPRlETTkBeFhQRCBN9XVFBXBBWA00Ue1gRRVZLUURZCVtGTRMAC0MXBUdXEwoWAAQDWhtJG1dXQg1BS0ASChIhd0ZNEwcaQwAKQFteXhYIEUcQG0kbXUtoEVBKTUJVUQtQFkMLQFIVSUZeU0lvV11dXQZaEVBbVkRBDxsIEhwSC1oKCEUNEGgVDVcQCxIFAgALWw9cGxgaQhZcXRsKElFXVAEHBwZWAVJdV1FXBwRUBgYBDV1YBVtUUwYACVFUEhs=",
       "detail": "HTTP response received; playback was not tested",
       "playlist_kind": "",
       "media_url": "",
       "resolution": "",
       "segment_count": 0,
       "is_live": null
+    }
+  },
+  {
+    "name": "Goldmines Bollywood",
+    "url": "https://fta.ektv.in/live/52/52_0.m3u8",
+    "group": "Backup",
+    "tvg_id": "GoldminesBollywood.in@SD",
+    "tvg_name": "Goldmines Bollywood",
+    "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-bollywood.png",
+    "language": "hi",
+    "country": "IN",
+    "category": "other",
+    "source": "BDIX IPTV",
+    "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
+    "stream_type": "hls",
+    "attributes": {
+      "tvg-id": "GoldminesBollywood.in@SD",
+      "tvg-name": "Goldmines Bollywood",
+      "tvg-logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-bollywood.png",
+      "channel-id": "GoldminesBollywood.in@SD",
+      "tvg-country": "IN",
+      "tvg-language": "hin",
+      "x-discovery-source-country": "IN",
+      "group-title": "Backup"
+    },
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+    },
+    "directives": [],
+    "stream_check": {
+      "status": "http_ok",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://fta.ektv.in/live/52/52_0.m3u8",
+      "detail": "Playlist HLS con 5 segmentos, 6s por segmento, en vivo",
+      "playlist_kind": "media",
+      "media_url": "",
+      "resolution": "",
+      "segment_count": 5,
+      "is_live": true
     }
   }
 ]
